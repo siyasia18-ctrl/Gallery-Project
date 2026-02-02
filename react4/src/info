@@ -1,0 +1,5 @@
+localstorage.setitem(key,value)
+
+localstorage.getitem(key)
+
+localStorage.removeItem('key')
